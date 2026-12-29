@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ansuman Rath</h1>
-<h3 align="center">Software Engineer / Associate | GenAI & Distributed Systems</h3>
+<h3 align="center">AI Software Engineer (Associate) | GenAI, Multi-Agent Systems & Full-Stack</h3>
 
 <img align="right" alt="GIF" height="300" width="380" src="https://user-images.githubusercontent.com/22797857/90096358-dba16400-dd54-11ea-8e44-e181ada72661.gif" />
 
@@ -8,7 +8,7 @@
 
 - 👯 I’d love to collaborate on any interesting idea or project
 
-- 💬 Ask me about **Python, Java, GenAI, Agentic AI, RAG, Model Context Protocol (MCP), LangGraph, AutoGen, LangChain, Transformers, Hugging Face, FastAPI, Spring WebFlux, PostgreSQL, PGVector, ChromaDB, FAISS, Redis, Apache Kafka, RabbitMQ, Keycloak, Docker, Kubernetes, AWS, Azure, GCP, ServiceNow**
+- 💬 Ask me about **Python, JavaScript, Java, FastAPI, React.js, Tailwind CSS, GenAI, Agentic AI, RAG, Model Context Protocol (MCP), LangGraph, LangChain, AutoGen, Pydantic, LLMOps, Hugging Face, PostgreSQL, PGVector, MySQL, Redis, RabbitMQ, OAuth 2.0, Keycloak, HashiCorp Vault, Docker, Kubernetes, Azure, GCP, AWS, ServiceNow**
 
 - 📫 How to reach me **ansumanrath54@gmail.com**
 
